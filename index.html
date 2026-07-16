@@ -1,148 +1,94 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Earodynamic.com is available for acquisition.">
-  <title>EARODYNAMIC.COM</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Earodynamic.com is available for acquisition." />
+    <meta name="theme-color" content="#08110f" />
+    <title>EARODYNAMIC.COM — Available for acquisition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="orb orb-one"></div>
+      <div class="orb orb-two"></div>
+      <div class="flow-lines"></div>
+    </div>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Earodynamic home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>EARODYNAMIC</span>
+      </a>
+      <a class="header-link" href="#inquire">Inquire <span aria-hidden="true">↘</span></a>
+    </header>
 
-    html,
-    body {
-      margin: 0;
-      min-height: 100%;
-    }
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="eyebrow"><span class="status-dot"></span> Premium domain available</div>
+        <h1 id="hero-title">
+          <span>Built for</span>
+          <span class="outline">what moves.</span>
+        </h1>
+        <div class="hero-bottom">
+          <p>One clear name for the next idea in sound, motion, mobility or technology.</p>
+          <a class="round-link" href="#inquire" aria-label="Go to inquiry form">
+            <span>Make an<br />inquiry</span>
+            <span class="round-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
 
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 32px 20px;
-      background: #ffffff;
-      color: #111111;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    }
+      <section class="domain-strip" aria-label="Domain name">
+        <span>EARODYNAMIC.COM</span>
+        <span aria-hidden="true">EARODYNAMIC.COM</span>
+      </section>
 
-    main {
-      width: 100%;
-      max-width: 560px;
-    }
+      <section class="inquiry" id="inquire" aria-labelledby="inquiry-title">
+        <div class="inquiry-copy">
+          <div class="section-index">01 / ACQUISITION</div>
+          <h2 id="inquiry-title">Let’s talk about the name.</h2>
+          <p>
+            Earodynamic.com is available for acquisition. Share a little about
+            yourself and your offer. Serious inquiries receive a personal reply.
+          </p>
+        </div>
 
-    h1 {
-      margin: 0 0 28px;
-      font-size: clamp(36px, 8vw, 58px);
-      line-height: 1;
-      letter-spacing: 0.04em;
-      font-weight: 700;
-    }
+        <form action="https://formspree.io/f/mgogovpk" method="POST">
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" type="text" name="name" autocomplete="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" type="email" name="email" autocomplete="email" placeholder="jane@company.com" required />
+            </div>
+          </div>
 
-    .intro {
-      margin: 0 0 30px;
-      max-width: 460px;
-      color: #4a4a4a;
-      font-size: 18px;
-      line-height: 1.6;
-    }
+          <div class="field">
+            <label for="company">Company <span>Optional</span></label>
+            <input id="company" type="text" name="company" autocomplete="organization" placeholder="Company name" />
+          </div>
 
-    form {
-      display: grid;
-      gap: 14px;
-    }
+          <div class="field">
+            <label for="message">Message or offer</label>
+            <textarea id="message" name="message" placeholder="Tell us about your interest in the domain..." required></textarea>
+          </div>
 
-    label {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
+          <input type="hidden" name="_subject" value="New inquiry about Earodynamic.com" />
+          <button type="submit"><span>Send inquiry</span><span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+    </main>
 
-    input,
-    textarea {
-      width: 100%;
-      border: 1px solid #d5d5d5;
-      border-radius: 6px;
-      padding: 14px 15px;
-      background: #ffffff;
-      color: #111111;
-      font: inherit;
-      font-size: 16px;
-    }
-
-    input:focus,
-    textarea:focus {
-      outline: 2px solid #111111;
-      outline-offset: 1px;
-      border-color: #111111;
-    }
-
-    textarea {
-      min-height: 140px;
-      resize: vertical;
-    }
-
-    button {
-      margin-top: 2px;
-      border: 0;
-      border-radius: 6px;
-      padding: 15px 18px;
-      background: #111111;
-      color: #ffffff;
-      font: inherit;
-      font-size: 16px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    button:hover {
-      background: #333333;
-    }
-
-    .footer {
-      margin-top: 24px;
-      color: #909090;
-      font-size: 13px;
-    }
-  </style>
-</head>
-
-<body>
-  <main>
-    <h1>EARODYNAMIC.COM</h1>
-
-    <p class="intro">
-      This domain name is available for acquisition.
-      For serious inquiries, please leave your contact details below.
-    </p>
-
-    <form action="https://formspree.io/f/mgogovpk" method="POST">
-      <label for="name">Your name</label>
-      <input id="name" type="text" name="name" placeholder="Your name" autocomplete="name" required>
-
-      <label for="email">Email address</label>
-      <input id="email" type="email" name="email" placeholder="Email address" autocomplete="email" required>
-
-      <label for="company">Company</label>
-      <input id="company" type="text" name="company" placeholder="Company (optional)" autocomplete="organization">
-
-      <label for="message">Message or offer</label>
-      <textarea id="message" name="message" placeholder="Message / Offer" required></textarea>
-
-      <input type="hidden" name="_subject" value="New inquiry about Earodynamic.com">
-
-      <button type="submit">Send Inquiry</button>
-    </form>
-
-    <div class="footer">Serious inquiries only.</div>
-  </main>
-</body>
+    <footer>
+      <span>EARODYNAMIC.COM</span>
+      <span>© <span id="year">2026</span></span>
+    </footer>
+  </body>
 </html>
